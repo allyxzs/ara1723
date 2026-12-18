@@ -1,0 +1,33 @@
+{
+  "opponent": "R. Almeida",
+  "surface": "clay",
+  "sets": [
+    {
+      "me": 6,
+      "opp": 4
+    },
+    {
+      "me": 3,
+      "opp": 6
+    },
+    {
+      "me": 7,
+      "opp": 6,
+      "tiebreak": 7
+    }
+  ],
+  "winners": 28,
+  "unforced": 22,
+  "first_serve_pct": 58,
+  "break_won": 4,
+  "break_total": 9,
+  "net_won": 11,
+  "net_total": 16,
+  "patterns": {
+    "crosscourt": 14,
+    "down_line": 9,
+    "drop": 5,
+    "lob": 3,
+    "approach": 8
+  }
+}
